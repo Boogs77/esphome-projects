@@ -9,9 +9,10 @@ page is the index.
 | <img src="https://raw.githubusercontent.com/Boogs77/gate-wifi/main/v2/images/3d_front.png" width="180"> | [**gate-wifi**](https://github.com/Boogs77/gate-wifi) | opens a gate through its control unit, reads its status and the temperature | ESP-12E, own PCB | 2021 board in use; rev. 02 not built |
 | <img src="https://raw.githubusercontent.com/Boogs77/rgbw-lamp/main/images/inside_lamp.jpg" width="180"> | [**rgbw-lamp**](https://github.com/Boogs77/rgbw-lamp) | RGBW ceiling lamp that keeps its wall switch | ESP-12F, perfboard or PCB | 2021 lamps in use; rev. 02 not built |
 | <img src="https://raw.githubusercontent.com/Boogs77/rfid-alarm/main/docs/wiring.png" width="180"> | [**rfid-alarm**](https://github.com/Boogs77/rfid-alarm) | tag reader and armed/disarmed LEDs for the house alarm | NodeMCU, MFRC522 | in use |
+| <img src="https://raw.githubusercontent.com/Boogs77/donkey-kong-cabinet/main/docs/wiring.png" width="180"> | [**donkey-kong-cabinet**](https://github.com/Boogs77/donkey-kong-cabinet) | tells Home Assistant the running game of an arcade cabinet and shows its artwork | NodeMCU, USB to the cabinet PC | in use |
 | <img src="https://raw.githubusercontent.com/Boogs77/moon-patrol/main/docs/wiring.svg" width="180"> | [**moon-patrol**](https://github.com/Boogs77/moon-patrol) | turns an arcade cabinet on and off and shows the artwork of the running game | NodeMCU and a relay board | clean redesign, not tested |
 | <img src="https://raw.githubusercontent.com/Boogs77/esp32-house-synoptic/main/images/synoptic_front.png" width="180"> | [**esp32-house-synoptic**](https://github.com/Boogs77/esp32-house-synoptic) | floor plan of the house with a LED for each door, window and motion sensor | ESP32, own PCB, 3D printed case | design stage, not built |
-| | [**esp-rs485-growattsph**](https://github.com/Boogs77/esp-rs485-growattsph) | reads a Growatt SPH solar inverter over RS485 | ESP32 | schematic and configuration only |
+| <img src="https://raw.githubusercontent.com/Boogs77/esp-rs485-growattsph/main/docs/wiring.png" width="180"> | [**esp-rs485-growattsph**](https://github.com/Boogs77/esp-rs485-growattsph) | reads a Growatt SPH solar inverter over RS485 | ESP32-WROOM, RS485 converter | schematic and configuration |
 
 ## Common choices
 
