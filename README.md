@@ -14,7 +14,7 @@ page is the index.
 | <img src="https://raw.githubusercontent.com/Boogs77/garden-irrigation/main/docs/wiring.png" width="180"> | [**garden-irrigation**](https://github.com/Boogs77/garden-irrigation) | six-zone garden irrigation with a safety timer on every zone | NodeMCU, 6-relay board, 12 V valves | in use |
 | <img src="https://raw.githubusercontent.com/Boogs77/moon-patrol-cabinet/main/docs/wiring.svg" width="180"> | [**moon-patrol-cabinet**](https://github.com/Boogs77/moon-patrol-cabinet) | turns an arcade cabinet on and off and shows the artwork of the running game | NodeMCU and a relay board | clean redesign, not tested |
 | <img src="https://raw.githubusercontent.com/Boogs77/esp32-house-synoptic/main/images/synoptic_front.png" width="180"> | [**esp32-house-synoptic**](https://github.com/Boogs77/esp32-house-synoptic) | floor plan of the house with a LED for each door, window and motion sensor | ESP32, own PCB, 3D printed case | design stage, not built |
-| <img src="https://raw.githubusercontent.com/Boogs77/esp-rs485-growattsph/main/images/board.jpg" width="180"> | [**esp-rs485-growattsph**](https://github.com/Boogs77/esp-rs485-growattsph) | reads a Growatt SPH solar inverter over RS485 | ESP32-WROOM, RS485 converter, mains module | built; not reading the inverter yet |
+| <img src="https://raw.githubusercontent.com/Boogs77/esp-rs485-growattsph/main/images/board.jpg" width="180"> | [**esp-rs485-growattsph**](https://github.com/Boogs77/esp-rs485-growattsph) | reads a Growatt SPH solar inverter over RS485 | ESP32-WROOM, RS485 converter, mains module | built and tested: values match the Growatt datalogger (test period until end of January 2027) |
 
 ## Common choices
 
